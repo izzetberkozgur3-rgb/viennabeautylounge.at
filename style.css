@@ -1,0 +1,309 @@
+/* Globale Einstellungen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+}
+
+/* Navigationsleiste */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: rgba(13, 13, 13, 0.95);
+    border-bottom: 1px solid #222222;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo Düzenlemeleri */
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.salon-logo {
+    height: 60px; /* Görsel olarak en ideal yükseklik */
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-left: 15px;
+}
+
+.nav-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Hero-Bereich */
+.hero {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.95));
+    padding: 0 20px;
+}
+
+.hero-subtitle {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #888888;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #a6a6a6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+    font-size: 14px;
+    color: #aaaaaa;
+    max-width: 550px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-whatsapp {
+    background-color: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.btn-main {
+    border: 1px solid #ffffff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+/* Slogan Bar */
+.statement-bar {
+    background-color: #141414;
+    text-align: center;
+    padding: 15px;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid #222222;
+    color: #cccccc;
+}
+
+/* Preisliste Styling */
+.pricing {
+    padding: 60px 4%;
+    border-bottom: 1px solid #141414;
+}
+
+.damen-section {
+    background-color: #111111;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.divider {
+    width: 50px;
+    height: 1px;
+    background: #444444;
+    margin: 10px auto 0 auto;
+}
+
+.price-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.price-column h3 {
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #1a1a1a;
+    padding: 8px 15px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-left: 3px solid #ffffff;
+    text-transform: uppercase;
+}
+
+.price-column h3 small {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: none;
+    color: #888888;
+    font-size: 11px;
+    display: block;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    border-bottom: 1px solid #1a1a1a;
+    font-size: 14px;
+}
+
+.price-item:hover {
+    background-color: rgba(255,255,255,0.02);
+}
+
+.price-item span:first-child { color: #dddddd; }
+.price-item span:last-child { font-weight: bold; color: #ffffff; font-family: 'Cinzel', serif; }
+.price-item small { display: block; color: #666666; font-size: 11px; margin-top: 2px; }
+
+/* Kontakt & Hours */
+.contact {
+    padding: 60px 5%;
+    background-color: #080808;
+}
+
+.contact-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-info, .contact-hours {
+    background-color: #0d0d0d;
+    padding: 25px;
+    border: 1px solid #1c1c1c;
+    border-radius: 4px;
+}
+
+.contact-info h3, .contact-hours h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.address, .phone {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #cccccc;
+}
+
+.phone a { color: white; text-decoration: none; font-weight: bold; }
+
+/* Social Buttons */
+.social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-social {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.btn-social.wa { background-color: #128c7e; color: white; }
+.btn-social.ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; }
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #141414;
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #050505;
+    border-top: 1px solid #111111;
+    color: #444444;
+    font-size: 12px;
+}
+
+.footer-badges {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #555555;
+}
+
+/* Desktop Anpassungen (Masaüstü Ekranlar) */
+@media (min-width: 768px) {
+    .price-container { flex-direction: row; }
+    .price-column { flex: 1; }
+    .contact-grid { flex-direction: row; }
+    .contact-info, .contact-hours { flex: 1; }
+    .hero-title { font-size: 46px; }
+    .hero-description { font-size: 16px; }
+}
